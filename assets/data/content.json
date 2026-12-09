@@ -634,9 +634,9 @@
             "caption": " FLOOD LIGHT 50W "
           }
         ],
-        "specTitle": "Specifications",
+        "specTitle": "— Selection Guide",
         "specNote": "",
-        "specTable": "Parameter | Specification\nPart number | FL-YE-01W050V144V01\nType | Flood Light · 50 W\nOutput | 144 V / 310 mA ±5 %\nLED load | 24C3B · 6 V LEDs (72 × SMD2835)\nDriver | Self-developed high-PF flyback (single-board)\nInput | 100–440 Vac · 47–63 Hz\nEfficiency @ 230 Vac | ≥ 91.4 %\nPF / THD | 0.957 / 27.89 %\nSurge | 4 kV\nDriver board size | 132 × 134.5 mm",
+        "specTable": "Rated Power| LED Qty| Luminous Flux(lm)|Dimension(mm)|Net Weight(g/kg)\n30W | 49|3733|182.4×22.5×159.8|360\n50W | 72|5627|205×23.5×165|480\n100W | 144 |10541|265×25.5×217|820\n150W | 224|15300|323×25.5×270|1280\n200W | 288|20649|362.3×36×305|1610\n300W | 432|34000|345×378|2390\n400W | 576|38989|388×460|3160",
         "faqKicker": "Flood Light 50 W · YE-01",
         "faq": [
           {
