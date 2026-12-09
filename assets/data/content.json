@@ -595,7 +595,7 @@
         "crumbCategory": "High Bay & Flood Light",
         "kicker": "Outdoor Luminaires · SKD / CKD",
         "title": "Flood Light 50W/100W/200W",
-        "lead": "FL-YE-01W050V144V01 — a 50 W flood light on the YE-01 platform, lab-tested with our self-developed driver technology. Ship finished luminaires, or knocked-down kits for local assembly.",
+        "lead": "Die-cast aluminum housing with integrated DOB driver solution. 168-240Vac wide voltage input and 4kV surge protection, engineered for unstable grid environments in South Asia.",
         "meta": "MOQ 300 pcs · Lead time 25 days · FOB Shanghai / Nhava Sheva",
         "badge": "YE-01 · FLOOD LIGHT 50 W",
         "certsLabel": "Options:",
@@ -603,27 +603,22 @@
           {
             "type": "image",
             "src": "assets/img/rl-flood-50w.png",
-            "caption": "YE-01 · FLOOD LIGHT 50 W"
+            "caption": "FLOOD LIGHT 50 W"
           },
           {
             "type": "image",
             "src": "assets/img/Flood_Light_100W_-2_1_.png",
-            "caption": "YE-01 · FLOOD LIGHT 100 W side"
+            "caption": "FLOOD LIGHT 100 W side"
           },
           {
             "type": "image",
             "src": "assets/img/YE-01-100W_behind.jpg",
-            "caption": "YE-01 · FLOOD LIGHT 100 W behind"
+            "caption": " FLOOD LIGHT 100 W behind"
           },
           {
             "type": "image",
             "src": "assets/img/pcb-flood-50w.png",
             "caption": "LED + DRIVER PCB · 132 × 134.5 MM"
-          },
-          {
-            "type": "image",
-            "src": "assets/img/skd-kit-flood.png",
-            "caption": "SKD KIT · ALL PARTS FOR LOCAL ASSEMBLY"
           }
         ],
         "specTitle": "Specifications",
@@ -664,7 +659,7 @@
             "a": "Yes. The LED board and the 132 × 134.5 mm driver board are separate assemblies, each held by screws and plug-in connectors. A failed driver is a board swap in minutes; the housing, gasket and optic stay in service."
           }
         ],
-        "bulletsText": "144 V / 310 mA ±5 % output — 24C3B · 6 V LED string\n100–440 Vac input, verified across the full range in an 18-page lab report\nPF 0.957 and THD 27.89 % at 230 Vac full load — measured, not estimated\n4 kV surge passed: 5 counts per polarity at 0 / 90 / 180 / 270° phase\nEOL-free single-board design — fewer parts, lower BOM",
+        "bulletsText": "Power range: 50W、100W、200W\nColor temperature: warm white\nAdjustable U-shaped mounting bracket, 180° tilt angle\nOEM logo printing and neutral packaging available\nMOQ flexible for project orders and distributor partners",
         "actionsText": "Download Test Report | #downloads\nRequest Quote | contact.html",
         "certsText": "RoHS, IP66, CE on request, BIS on request",
         "keySpecsText": "Parameter|100W|200W|500W\nOutput|144 V / 610 mA ±5 %|On request|On request",
