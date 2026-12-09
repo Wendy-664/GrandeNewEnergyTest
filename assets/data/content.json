@@ -175,6 +175,14 @@
         "type": "pdf",
         "href": "../assets/img/hb-scene-workshop.webp",
         "action": "WEBP"
+      },
+      {
+        "title": "Flood_light_skd.png",
+        "product": "flood light skd",
+        "pages": "—",
+        "type": "pdf",
+        "href": "../assets/img/Flood_light_skd.png",
+        "action": "PNG"
       }
     ],
     "comingNext": [
@@ -619,6 +627,11 @@
             "type": "image",
             "src": "assets/img/pcb-flood-50w.png",
             "caption": "LED + DRIVER PCB · 132 × 134.5 MM"
+          },
+          {
+            "type": "image",
+            "src": "assets/img/Flood_light_skd.png",
+            "caption": " FLOOD LIGHT 50W "
           }
         ],
         "specTitle": "Specifications",
